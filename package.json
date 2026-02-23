@@ -1,0 +1,17 @@
+{
+  "name": "dreamwright-support",
+  "version": "1.0.0",
+  "description": "Dreamwright support site tests",
+  "scripts": {
+    "test": "jest",
+    "test:content": "jest tests/content.test.js",
+    "test:html": "jest tests/html.test.js",
+    "test:links": "jest tests/links.test.js"
+  },
+  "devDependencies": {
+    "cheerio": "^1.0.0",
+    "html-validate": "^9.0.0",
+    "jest": "^29.0.0",
+    "node-fetch": "^2.7.0"
+  }
+}
